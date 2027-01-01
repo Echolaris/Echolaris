@@ -1,58 +1,37 @@
+<h1 align="center">Echolaris</h1>
 
-<div align="center">
+<p align="center">
+  <strong>Exploring the Unknown.</strong><br>
+  <em>A quiet space for curiosity, exploration,&nbsp;and&nbsp;creation.</em>
+</p>
 
-# E C H O L A R I S
+![Fine blue waves converge at a luminous point beneath a faint orbital arc.](assets/echolaris-visual.svg)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=18&duration=3200&pause=1000&color=65B8FF&center=true&vCenter=true&width=600&lines=Exploring+the+Unknown.;Thinking+Carefully%2C+Building+Curiously.;Signal+Processing+%C2%B7+Deep+Learning+%C2%B7+Computing." alt="Typing SVG" />
+<br>
 
-<br/>
+### About
 
-*An independent space for curiosity, exploration, and creation.*
+I'm interested in radar imaging, signal processing, and machine learning.
 
-<br/>
+My current interests lie in radar imaging and autofocus, particularly how deep learning and reinforcement learning can be applied to these problems.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Echolaris-65B8FF?style=flat-square&logo=github&logoColor=white&labelColor=080D18)](https://github.com/Echolaris)
+Beyond research, I enjoy programming and tinkering with software.
 
-</div>
+<br>
 
-<br/>
+### Areas of Interest
 
----
-
-## 01 / ABOUT
-
-Interested in radar imaging, signal processing, and machine learning.
-
-Currently exploring radar imaging, autofocus methods, and learning-based approaches, including reinforcement learning.
-
-I also enjoy programming and tinkering with software in my spare time.
-
-<br/>
-
-## 02 / AREAS OF INTEREST
-
-### 01 — Radar & Signal Processing
-
+**Radar & Signal Processing**<br>
 Radar imaging, autofocus, array signal processing, and radar systems.
 
-<br/>
+**Deep Learning & Reinforcement&nbsp;Learning**<br>
+Neural networks, deep learning, and reinforcement learning, with an emphasis on applications in radar imaging and signal processing.
 
-### 02 — Deep Learning & Reinforcement Learning
+<br>
 
-Deep learning, neural networks, and reinforcement learning, with a focus on radar imaging and signal processing applications.
+<p align="center">✦</p>
 
-<br/>
-
----
-
-<div align="center">
-
-### Keep Exploring.
-
-<sub>Curiosity has no boundaries.</sub>
-
-<br/><br/>
-
-<sub>ECHOLARIS · 2027</sub>
-
-</div>
+<p align="center">
+  <strong>Keep Exploring.</strong><br>
+  <em>There is always more to discover.</em>
+</p>
